@@ -12,6 +12,6 @@ Dans le paquet, on calcule la significativité à partir de ARR et PY. Pourrait 
 
 * On pourrait avoir une app qui fait le calcul non pas pour une valeur paire de number of cases mais tout une gamme de paires à PY fixés, ce qui permettrait de représenter une gamme d'intervalles _(juste une idéee)_ -> **à clarifier**
 
-* Le lien vers le fichier d'aide ne fonctionne pas. Je ne vois pas comment faire. 
+* Faire un lien vers une aide en ligne -> **fait**
 
 
